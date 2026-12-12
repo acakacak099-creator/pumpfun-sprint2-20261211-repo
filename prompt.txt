@@ -1,0 +1,1 @@
+Standing rule from the user (28 Nov 2026): work every free make.fun bounty, skip paid ones; follow the six-step workflow (scout, research rules/top board, build fresh code, test/mock-judge, verify all checks green, submit and learn); work autonomously without per-step approval and report only results.
